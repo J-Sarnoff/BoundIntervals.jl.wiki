@@ -1,1 +1,3 @@
-Welcome to the BoundIntervals.jl wiki!
+h2. BoundIntervals
+h3. Open, Closed and Mixed Bounds for Extended Real Intervals
+
