@@ -1,3 +1,4 @@
-h4. BoundIntervals
+h3. BoundIntervals
+
 h5. Open, Closed and Mixed Bounds for Extended Real Intervals
 
