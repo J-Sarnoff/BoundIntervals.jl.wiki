@@ -1,4 +1,4 @@
 h2. BoundIntervals
 
-h4. p=Open, Closed and Mixed Bounds for Extended Real Intervals
+p=Open, Closed and Mixed Bounds for Extended Real Intervals
 
